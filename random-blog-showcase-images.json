@@ -1,0 +1,11 @@
+---
+permalink: /blog-image-showcase-list.json
+layout: null
+---
+
+[
+  {% assign imgs = site.static_files | where_exp: "file", "file.path contains '/images/blog/showcase/'" %}
+  {% for file in imgs %}
+    "{{ file.path | escape }}"{% unless forloop.last %},{% endunless %}
+  {% endfor %}
+]
