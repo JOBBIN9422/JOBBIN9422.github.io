@@ -193,8 +193,11 @@ html, body {
     color: #BDBDBD;
 }
 .header-title {
-    text-align: center;
-    margin: auto;
+	display: flex;
+	flex-direction: column;
+    align-items: flex-left;
+	margin-left: 1%;
+	width: 80%;
     font-size: 3em;
 }
 .header-pic {
@@ -278,9 +281,8 @@ html, body {
     }
 
     .header-title {
-        text-align: center;
-        margin: auto;
         font-size: 1.75em;
+		width: 65%;
     }
 
     .social-links-container {
