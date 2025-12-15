@@ -1,5 +1,5 @@
 ---
-title: Tamagotchi Emulator Palm OS Port
+title: Palm OS Tamagotchi Emulator
 layout: default
 ---
 
