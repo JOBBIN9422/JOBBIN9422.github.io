@@ -283,7 +283,7 @@ html, body {
 /* mobile definitions */
 @media screen and (max-width: 1080px) {
 	.header {
-		width: 85%;
+		width: 100%;
 	}
 	.header-container {
 		height: 2em;
@@ -294,7 +294,7 @@ html, body {
     }
 
     .header-title {
-        font-size: 1em;
+        font-size: 0.75em;
 		width: 15%;
     }
 	
@@ -313,7 +313,7 @@ html, body {
         display: flex;
         justify-content: space-between;
         width: 100%;
-        font-size: 1em;
+        font-size: 0.75em;
     }
 
     .profile-image > img {
